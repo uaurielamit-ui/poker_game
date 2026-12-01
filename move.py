@@ -1,4 +1,5 @@
 import data
+import winn
 
 
 
@@ -15,4 +16,6 @@ def game():
     comp_change = data.computer_logic(comp)
     if comp_change != False:
         data.make_change(comp, comp_change,cards)
-    print(player,comp)
+    winner = winn.find_winner(comp, player)
+    print("end winners") 
+    return winner
