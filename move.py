@@ -17,5 +17,6 @@ def game():
     if comp_change != False:
         data.make_change(comp, comp_change,cards)
     winner = winn.find_winner(comp, player)
-    print("end winners") 
+    print(f"your hand {player}")
+    print(f"computer hand {comp}") 
     return winner
