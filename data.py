@@ -53,9 +53,8 @@ def what_c():
     ch_cards = []
     ok = False
     while not ok:
-        changin_cards = input("enter the indexes of the card you wont to change max 3: ")
-        changin_cards = changin_cards.split()
-        if len(changin_cards) <= 3:
+        changin_cards = input("enter the indexes of the card you wont to change max 3: ").split()
+        if 0 < len(changin_cards) <= 3 :
                 for c  in changin_cards:
                     if c.isdigit() == True:
                         if int(c) <= 5 and int(c)>0:

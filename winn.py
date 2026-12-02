@@ -41,8 +41,8 @@ def if_for_of_a(comp:list,player:list):
 def if_fool_h(comp,player):
     rank_c = find_cuan(comp,3)
     rank_p = find_cuan(comp,3)
-    rank_c2 = find_cuan(comp,2)
-    rank_p2 = find_cuan(comp,2)
+    rank_c2 = find_cuan(comp,2,rank_c)
+    rank_p2 = find_cuan(comp,2,rank_p2)
 
     if rank_c > rank_p and rank_c2 > 0:
         return "computer"
